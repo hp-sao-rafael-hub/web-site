@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/pt/servicos/imd",
+      "destination": "https://imd.hospitalsaorafael.com/",
+      "permanent": true
+    },
+    {
+      "source": "/en/servicos/imd",
+      "destination": "https://imd.hospitalsaorafael.com/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/servicos/imd/",
+      "destination": "https://imd.hospitalsaorafael.com/",
+      "permanent": true
+    },
+    {
+      "source": "/en/servicos/imd/",
+      "destination": "https://imd.hospitalsaorafael.com/",
+      "permanent": true
+    }
+  ]
+}

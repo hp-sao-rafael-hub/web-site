@@ -126,3 +126,7 @@
 
 ## Concluído
 <!-- movido aqui após implementação -->
+
+## Registro — Migração do IMD (01/12/2026)
+
+- 2026-12-01 — [[03-empresa/pessoas/equipe/enzo|Enzo]] transferiu a página institucional do IMD para o repositório de especialidades e preparou a remoção da seção antiga da home, com link no menu e no carrossel de serviços, redirecionamento dos endereços antigos em português e inglês e compatibilidade com a âncora `#imd`. Validou o build institucional, as homes exportadas e a remoção da página antiga do sitemap. O espelho desta rodada está no TASKS.md porque o vault do Obsidian não estava disponível.

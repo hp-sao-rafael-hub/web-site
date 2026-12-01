@@ -242,7 +242,7 @@ export function Header({
                   <NavLink
                     href={item.href}
                     isActive={activeSection === sectionId}
-                    onClick={() => handleNavClick(item.href)}
+                    onClick={item.href.startsWith("https://") ? undefined : () => handleNavClick(item.href)}
                     className={cn("px-3 py-1.5 rounded-lg inline-flex items-center", hasChildren ? "gap-1" : undefined)}
                   >
                     {item.label}
@@ -389,7 +389,11 @@ export function Header({
                   ) : (
                     <a
                       href={item.href}
-                      onClick={(e) => { e.preventDefault(); handleNavClick(item.href) }}
+                      onClick={(e) => {
+                        if (item.href.startsWith("https://")) return
+                        e.preventDefault()
+                        handleNavClick(item.href)
+                      }}
                       className={cn(
                         "block px-4 py-3 text-sm font-semibold",
                         "transition-colors duration-200 rounded-sm",

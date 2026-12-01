@@ -1,5 +1,12 @@
 {
   "routes": [
+    { "route": "/pt/servicos/imd/index.html", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+    { "route": "/pt/servicos/imd", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+    { "route": "/pt/servicos/imd/", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+    { "route": "/en/servicos/imd/index.html", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+    { "route": "/en/servicos/imd", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+    { "route": "/en/servicos/imd/", "redirect": "https://imd.hospitalsaorafael.com/", "statusCode": 301 },
+
     {
       "route": "/",
       "redirect": "/pt/",

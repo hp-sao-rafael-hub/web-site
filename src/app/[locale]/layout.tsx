@@ -6,6 +6,7 @@
 // =============================================================================
 
 import type { Metadata, Viewport } from "next"
+import { IMD_SITE_URL } from "@/lib/data/imd"
 import { SITE_METADATA, SCHEMA_DATA, NAV_ITEMS, NAV_CTA } from "@/lib/constants"
 import { ConditionalSiteHeader } from "@/components/molecules/conditional-site-header"
 import FacebookPixel from "@/components/FacebookPixel"
@@ -21,7 +22,7 @@ export function generateStaticParams() {
 const NAV_KEY_BY_HREF: Record<string, string> = {
   "#hero": "inicio",
   "#diferenciais": "diferenciais",
-  "#imd": "imd",
+  [IMD_SITE_URL]: "imd",
   "#servicos": "servicos",
   "#especialidades": "especialidades",
   "#produtos": "produtos",

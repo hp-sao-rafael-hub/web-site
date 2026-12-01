@@ -7,6 +7,7 @@
 // =============================================================================
 
 import type { Metadata } from "next"
+import { IMD_SITE_URL } from "@/lib/data/imd"
 import { setRequestLocale } from "next-intl/server"
 import { HomeTemplate } from "@/components/templates/home-template"
 import { SITE_URL } from "@/lib/data/meta"
@@ -40,6 +41,11 @@ export default async function Home({
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: "<!-- teste deploy 05/05 -->" }} />
+      <script
+        dangerouslySetInnerHTML={{
+          __html: `if (location.hash === "#imd") location.replace(${JSON.stringify(IMD_SITE_URL)} + location.search);`,
+        }}
+      />
       <HomeTemplate />
     </>
   )

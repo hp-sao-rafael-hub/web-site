@@ -45,13 +45,10 @@ import { ServiceReferencesBlock } from "@/components/organisms/service-reference
 import { ServiceStickyCta } from "@/components/molecules/service-sticky-cta"
 import { ServiceSchema } from "@/components/atoms/service-schema"
 
-import { FOOTER_DATA, ESPECIALIDADES_DATA } from "@/lib/constants"
+import { FOOTER_DATA } from "@/lib/constants"
 import { SITE_URL } from "@/lib/data/meta"
-import { SpecialtyGrid } from "@/components/organisms/specialty-grid"
 import type { ServiceDetailData } from "@/lib/services-content"
-import type { FooterData, EspecialidadesData } from "@/types"
-
-const IMD_ESPECIALIDADES = ESPECIALIDADES_DATA as unknown as EspecialidadesData
+import type { FooterData } from "@/types"
 
 // -----------------------------------------------------------------------------
 // TYPES
@@ -138,17 +135,11 @@ export function ServiceDetailTemplate({
       <ServicePageHero
         data={hero}
         breadcrumbItems={breadcrumbItems}
-        pills2x2={data.slug === "imd"}
         whatsappHref={serviceWhatsapp}
       />
 
       {/* 1. Intro long-form */}
       {intro && <ServiceIntroBlock data={intro} sectionId="intro" />}
-
-      {/* 1b. Especialidades com modal — apenas IMD */}
-      {data.slug === "imd" && (
-        <SpecialtyGrid data={IMD_ESPECIALIDADES} />
-      )}
 
       {/* 2. Indicações */}
       {indications && (

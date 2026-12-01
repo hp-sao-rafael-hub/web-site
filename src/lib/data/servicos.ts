@@ -1,3 +1,5 @@
+import { IMD_SITE_URL } from "./imd"
+
 // NOTA: Serviços são do hospital (infraestrutura).
 // Diferente de "Produtos" (experiências adicionais ao paciente/médico).
 export const SERVICOS_DATA = {
@@ -31,7 +33,7 @@ export const SERVICOS_DATA = {
         "O IMD do Hospital São Rafael reúne consultas e exames em um só lugar, com mais precisão, agilidade e muito mais conforto.",
       icon: "microscope",
       image: "/assets/images/servicos/imd2.jpg",
-      href: "/servicos/imd",
+      href: IMD_SITE_URL,
     },
     {
       id: "laboratorio",

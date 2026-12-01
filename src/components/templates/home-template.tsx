@@ -34,7 +34,6 @@ import {
   HERO_DATA,
   STATS_DATA,
   DIFERENCIAIS_DATA,
-  IMD_SECTION_DATA,
   SERVICOS_DATA,
   PRODUTOS_DATA,
   JORNADA_DATA,
@@ -53,7 +52,6 @@ import type {
   FAQData,
   FooterData,
   ServiceItem,
-  NavCTA,
 } from "@/types"
 
 // -----------------------------------------------------------------------------
@@ -235,23 +233,6 @@ export async function HomeTemplate() {
       {/* ================================================================= */}
       <ProductsSection
         data={produtosData}
-      />
-
-      {/* ================================================================= */}
-      {/* DOBRA 5 — IMD                                                     */}
-      {/* Instituto Médico e Diagnóstico + Especialidades                   */}
-      {/* ================================================================= */}
-      <ContentBlock
-        data={{
-          kicker: IMD_SECTION_DATA.kicker,
-          headline: IMD_SECTION_DATA.headline,
-          description: IMD_SECTION_DATA.description as unknown as readonly string[],
-          ctas: IMD_SECTION_DATA.ctas as unknown as NavCTA[],
-          image: { ...IMD_SECTION_DATA.image },
-        }}
-        imagePosition="left"
-        background="white"
-        id="imd"
       />
 
       {/* ================================================================= */}

@@ -5,7 +5,6 @@
 // Cada entrada segue o ServiceDetailData interface.
 // =============================================================================
 
-import { IMD_WHATSAPP_URL } from "@/lib/tintim"
 import type { FAQData } from "@/types"
 
 // -----------------------------------------------------------------------------
@@ -771,151 +770,6 @@ const INTERNACAO: ServiceDetailData = {
 }
 
 // -----------------------------------------------------------------------------
-// CONTEÚDO — IMD (Instituto Médico e Diagnóstico)
-// -----------------------------------------------------------------------------
-
-const IMD: ServiceDetailData = {
-  slug: "imd",
-  whatsapp: IMD_WHATSAPP_URL,
-  meta: {
-    title: "IMD | Instituto Médico e Diagnóstico do Hospital São Rafael",
-    description:
-      "Consultas, exames de imagem, laboratório e check-up em um só lugar, integrados ao centro cirúrgico. Atendimento particular com laudo em até 24h. Conheça o IMD do Hospital São Rafael, em BH.",
-  },
-  navSections: [
-    { id: "intro", label: "O que é o IMD" },
-    { id: "especialidades", label: "Especialidades" },
-    { id: "equipamentos", label: "O que oferecemos" },
-    { id: "infraestrutura", label: "Estrutura" },
-    { id: "numeros", label: "Números" },
-    { id: "jornada", label: "Como funciona" },
-    { id: "agendar", label: "Agende sua consulta" },
-    { id: "depoimentos", label: "Depoimentos" },
-    { id: "faq", label: "Perguntas frequentes" },
-    { id: "para-o-medico", label: "Para o médico" },
-  ],
-  hero: {
-    kicker: "INSTITUTO MÉDICO E DIAGNÓSTICO",
-    headline: "Estrutura tecnológica, especialistas e diagnóstico integrado.",
-    subheadline:
-      "O IMD reúne consultas, exames de imagem, laboratório e check-up em um único instituto particular. Laudo em até 24h e prontuário integrado ao centro cirúrgico do Hospital São Rafael, conforme a indicação e a avaliação da equipe responsável.",
-    backgroundImage: "/assets/images/servicos/imd-hero.jpg",
-    imagePosition: "35% 45%",
-    overlayClassName:
-      "bg-gradient-to-t from-charcoal via-charcoal/55 to-transparent lg:bg-gradient-to-r lg:from-charcoal lg:from-10% lg:via-charcoal/65 lg:via-70% lg:to-transparent",
-    pills: [
-      "14 Especialidades",
-      "Consultas e Exames",
-      "Laudo em até 24h",
-      "Atendimento Particular",
-    ],
-  },
-  intro: {
-    kicker: "O QUE É O IMD",
-    headline: "Um instituto pensado para reunir todo o seu diagnóstico.",
-    paragraphs: [
-      "O Instituto Médico e Diagnóstico (IMD) do Hospital São Rafael reúne consultas, exames de imagem, laboratório e check-up em um mesmo espaço, com atendimento exclusivamente particular.",
-      "Por funcionar dentro do mesmo complexo do centro cirúrgico, o IMD pode apoiar a conexão entre avaliação, diagnóstico e procedimento. Resultados e laudos podem ser consultados pela equipe autorizada, e a necessidade de novos exames depende da avaliação do caso.",
-      "Os laudos ficam disponíveis em até 24 horas, dando agilidade para a próxima etapa do seu cuidado.",
-    ],
-  },
-  equipment: {
-    kicker: "O QUE OFERECEMOS",
-    headline: "Tudo o que o seu diagnóstico precisa, em um só lugar.",
-    description:
-      "Da avaliação pré-operatória ao check-up completo, com equipe e tecnologia integradas ao centro cirúrgico.",
-    items: [
-      { icon: "clipboard-check", title: "Avaliação pré-operatória", description: "Consultas e exames que preparam você para a cirurgia com segurança e previsibilidade." },
-      { icon: "stethoscope", title: "Consultas com especialistas", description: "Atendimento com médicos das 14 especialidades atendidas no instituto." },
-      { icon: "heart-pulse", title: "Teste ergométrico", description: "Avaliação do seu desempenho cardiológico sob esforço, com acompanhamento especializado." },
-      { icon: "scan", title: "Tomografia computadorizada", description: "Exames de imagem de alta definição para um diagnóstico preciso." },
-      { icon: "waves", title: "Ultrassonografia", description: "Exames de ultrassom para diferentes regiões, com agilidade na liberação do laudo." },
-      { icon: "activity", title: "Raio-X digital", description: "Imagens digitais com qualidade e rapidez na entrega dos resultados." },
-      { icon: "flask", title: "Laboratório clínico", description: "Coleta e análises laboratoriais integradas ao seu prontuário." },
-      { icon: "user-check", title: "Check-up", description: "Avaliação completa da sua saúde, reunida em um único atendimento." },
-    ],
-  },
-  medico: {
-    kicker: "PARA O MÉDICO",
-    headline: "Diagnóstico ágil e integrado ao seu paciente cirúrgico.",
-    description:
-      "O IMD trabalha conectado ao bloco cirúrgico, dando ao médico assistente agilidade e rastreabilidade em cada etapa.",
-    benefits: [
-      { icon: "clock", title: "Laudo digital em até 24h", description: "Resultados disponíveis no prontuário com rapidez para a sua decisão clínica." },
-      { icon: "building-2", title: "Consultório no IMD", description: "Estrutura para o atendimento dos seus pacientes dentro do mesmo complexo." },
-      { icon: "git-merge", title: "Integração com o bloco cirúrgico", description: "Exames e laudos alimentam o prontuário do centro cirúrgico, sem retrabalho." },
-      { icon: "activity", title: "Agilidade no diagnóstico", description: "Da avaliação ao procedimento, sem espera entre as etapas." },
-    ],
-    ctaLabel: "Falar com Relacionamento Médico",
-    ctaHref: "/para-cirurgioes-parceiros/",
-  },
-  galleryBlock: {
-    kicker: "ESTRUTURA",
-    headline: "Um instituto preparado para acolher você.",
-    description:
-      "Ambientes confortáveis para consultas e exames, com equipe dedicada e tecnologia integrada ao centro cirúrgico.",
-    images: [
-      { src: "/assets/images/servicos/imd2.jpg", alt: "Recepção do Instituto Médico e Diagnóstico" },
-      { src: "/assets/images/servicos/imd2.jpg", alt: "Sala de exames de imagem do IMD" },
-      { src: "/assets/images/servicos/imd2.jpg", alt: "Consultório do IMD" },
-    ],
-    features: [
-      { icon: "check-circle", title: "14 especialidades atendidas", description: "Consultas com especialistas reunidas em um único instituto" },
-      { icon: "check-circle", title: "Laudo em até 24h", description: "Resultados liberados com agilidade para a próxima etapa do cuidado" },
-      { icon: "check-circle", title: "Integrado ao centro cirúrgico", description: "Diagnóstico e procedimento conectados pelo prontuário digital" },
-      { icon: "check-circle", title: "Atendimento particular", description: "Agendamento ágil e acolhimento em cada etapa" },
-    ],
-    cta: { label: "Falar com Atendimento", href: IMD_WHATSAPP_URL },
-  },
-  highlights: {
-    kicker: "NÚMEROS QUE COMPROVAM",
-    headline: "Diagnóstico que adianta o seu cuidado.",
-    items: [
-      { id: "especialidades", metric: "14", icon: "stethoscope", title: "Especialidades", description: "Consultas com especialistas reunidas no mesmo instituto, para avaliar você com profundidade." },
-      { id: "laudo", metric: "24h", icon: "clock", title: "Laudo em até 24h", description: "Resultados liberados com agilidade, sem prolongar a espera entre diagnóstico e procedimento." },
-      { id: "exames", metric: "8", icon: "scan", title: "Áreas de Exame", description: "Consultas, imagem, laboratório e check-up reunidos em um único atendimento." },
-      { id: "integracao", metric: "100%", icon: "git-merge", title: "Integração com o Bloco", description: "Exames e laudos no mesmo prontuário do centro cirúrgico, com rastreabilidade total." },
-    ],
-  },
-  journey: {
-    kicker: "COMO FUNCIONA",
-    headline: "Do agendamento ao laudo, sem complicação.",
-    intro: "Um fluxo pensado para integrar diagnóstico e procedimento em uma jornada contínua.",
-    steps: [
-      { number: "01", title: "Agendamento direto", description: "Agende pelo WhatsApp ou pelo time de relacionamento. Nossa equipe orienta sobre preparo, documentos e horário." },
-      { number: "02", title: "Preparo orientado", description: "Você recebe todas as instruções específicas para cada consulta ou exame, com clareza e antecedência." },
-      { number: "03", title: "Atendimento no IMD", description: "Consultas com especialistas e exames disponíveis no mesmo instituto, conforme agenda e indicação." },
-      { number: "04", title: "Laudo e integração", description: "Resultados disponíveis em até 24 horas, registrados no prontuário digital e acessíveis ao médico assistente." },
-      { number: "05", title: "Continuidade do cuidado", description: "Diagnóstico conectado ao centro cirúrgico: do IMD direto para o planejamento cirúrgico, sem retrabalho." },
-    ],
-  },
-  testimonials: {
-    headline: "O que dizem nossos pacientes",
-    items: [
-      { id: "t1", quote: "Fiz todos os exames pré-operatórios em um só lugar e em um dia. Quando cheguei para a cirurgia, estava tudo pronto. Praticidade e tranquilidade do início ao fim.", author: "Fernanda L.", role: "Paciente, Avaliação Pré-operatória", image: "" },
-      { id: "t2", quote: "Os laudos saíram rápido e meu médico já tinha tudo em mãos. Não precisei repetir nenhum exame nem correr atrás de papel.", author: "Júlio C.", role: "Paciente, Check-up", image: "" },
-      { id: "t3", quote: "Como médica, ter o IMD integrado ao bloco cirúrgico faz toda a diferença: recebo os exames no prontuário e ganho agilidade para decidir.", author: "Dra. Helena M.", role: "Cirurgiã Parceira", image: "" },
-    ],
-  },
-  faq: {
-    kicker: "PERGUNTAS FREQUENTES",
-    headline: "Perguntas frequentes sobre o IMD",
-    items: [
-      { id: "imd-faq-1", question: "O atendimento do IMD é particular?", answer: "Sim. O Instituto Médico e Diagnóstico atende exclusivamente em regime particular. Nossa equipe de relacionamento orienta sobre valores, preparo e agendamento de cada consulta ou exame." },
-      { id: "imd-faq-2", question: "Em quanto tempo recebo o resultado dos exames?", answer: "Os laudos ficam disponíveis em até 24 horas, conforme o tipo de exame. Os resultados são registrados no prontuário digital, o que dá agilidade para a próxima etapa do seu cuidado." },
-      { id: "imd-faq-3", question: "Como agendar uma consulta ou exame?", answer: "O agendamento é feito pelo WhatsApp. Nossa equipe de relacionamento orienta sobre o preparo necessário, os documentos e o melhor horário para você." },
-      { id: "imd-faq-4", question: "O IMD é integrado ao centro cirúrgico?", answer: "Sim. O IMD funciona dentro do mesmo complexo do centro cirúrgico. Quando autorizado e aplicável, o acesso a consultas, exames e laudos pode apoiar a continuidade do cuidado. A equipe define se novos exames são necessários." },
-      { id: "imd-faq-5", question: "Quais especialidades são atendidas?", answer: "São 14 especialidades: Cardiologia, Cabeça e Pescoço, Dermatologia, Urologia, Ginecologia, Mastologia, Cirurgia Geral, Neurocirurgia, Ortopedia, Cirurgia Plástica, Cirurgia Vascular, Otorrinolaringologia, Oftalmologia e Clínica da Dor." },
-      { id: "imd-faq-6", question: "Quais exames o IMD realiza?", answer: "O IMD realiza tomografia computadorizada, ultrassonografia, raio-X digital, exames laboratoriais, ECG, ecocardiograma, teste ergométrico e outros exames conforme indicação médica. Todos os resultados são integrados ao prontuário digital." },
-      { id: "imd-faq-7", question: "Posso fazer o pré-operatório no IMD?", answer: "Sim. O IMD é o local ideal para a avaliação pré-operatória: consultas com especialistas e todos os exames necessários são realizados no mesmo instituto, com os resultados integrados ao prontuário do centro cirúrgico. Nossa equipe coordena o agendamento de cada etapa." },
-      { id: "imd-faq-8", question: "Meu médico pode receber o laudo direto?", answer: "Sim. Os laudos ficam disponíveis no prontuário digital compartilhado, acessíveis ao médico assistente em até 24 horas. O médico também pode solicitar que a equipe envie os resultados por canais diretos. A integração elimina a necessidade de o paciente transportar exames físicos." },
-    ],
-  },
-  schemaType: "MedicalClinic",
-  lastReviewed: "2026-06-11",
-}
-
-// -----------------------------------------------------------------------------
 // CONTEÚDO — Terapia Hiperbárica
 // -----------------------------------------------------------------------------
 
@@ -1091,6 +945,5 @@ const HIPERBARICA: ServiceDetailData = {
 export const SERVICES_CONTENT: Record<string, ServiceDetailData> = {
   "centro-cirurgico": CENTRO_CIRURGICO,
   "internacao": INTERNACAO,
-  "imd": IMD,
   "hiperbarica": HIPERBARICA,
 }

@@ -7,6 +7,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
+import { IMD_SITE_URL } from "@/lib/data/imd"
 import { ArrowRight } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { Kicker } from "@/components/atoms/kicker"
@@ -58,7 +59,7 @@ export function ServiceRelatedBlock({
           {items.map((item) => (
             <li key={item.slug}>
               <Link
-                href={`/servicos/${item.slug}`}
+                href={item.slug === "imd" ? IMD_SITE_URL : `/servicos/${item.slug}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(
