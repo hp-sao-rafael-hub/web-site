@@ -24,6 +24,7 @@ import { HSR_WHATSAPP_URL } from "@/lib/tintim"
 // Sidebar TOC (ServiceSidebarNav): flutuante fixed no desktop XL.
 // =============================================================================
 
+import { useTranslations } from "next-intl"
 import { Footer } from "@/components/organisms/footer"
 import { ServicePageHero } from "@/components/organisms/service-page-hero"
 import { ServiceGalleryBlock } from "@/components/organisms/service-gallery-block"
@@ -95,6 +96,7 @@ export function ServiceDetailTemplate({
 
   // schemaType vindo do dado tem prioridade sobre o default da prop
   const resolvedSchemaType = data.schemaType ?? schemaType
+  const hours = useTranslations("hours")
 
   // WhatsApp do serviço: IMD (e afins) definem o próprio; demais serviços do
   // hospital caem no número do hospital. Propagado a todos os CTAs desta página.
@@ -137,6 +139,7 @@ export function ServiceDetailTemplate({
       {/* Hero (breadcrumb renderizado como overlay interno) */}
       <ServicePageHero
         data={hero}
+        openingHours={data.slug === "hiperbarica" ? hours("allDay") : undefined}
         breadcrumbItems={breadcrumbItems}
         pills2x2={data.slug === "imd"}
         whatsappHref={serviceWhatsapp}
@@ -222,6 +225,7 @@ export function ServiceDetailTemplate({
       {acompanhante && (
         <ServiceAcompanhanteBlock
           data={acompanhante}
+          changeoverHours={data.slug === "internacao" ? hours("until") : undefined}
           sectionId="acompanhante"
         />
       )}

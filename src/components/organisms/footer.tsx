@@ -9,6 +9,7 @@
 
 import Link from "next/link"
 import { useTranslations } from "next-intl"
+import { HoursDialog } from "@/components/organisms/opening-hours"
 import { cn } from "@/lib/utils"
 import { Logo } from "@/components/atoms/logo"
 import { ContactInfoBlock } from "@/components/molecules/contact-info-block"
@@ -42,7 +43,7 @@ export function Footer({ data, className }: FooterProps) {
       {/* CORPO PRINCIPAL                                                      */}
       {/* ------------------------------------------------------------------ */}
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr] gap-12">
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:flex lg:justify-between lg:gap-8">
 
           {/* Coluna 1: Logo + descrição + mini stats + social */}
           <div className="flex flex-col gap-6">
@@ -92,7 +93,7 @@ export function Footer({ data, className }: FooterProps) {
           })}
 
           {/* Coluna de contato */}
-          <div className="flex flex-col gap-6">
+          <div className="flex min-w-0 flex-col gap-6 [overflow-wrap:anywhere] md:odd:col-span-2 lg:max-w-[360px]">
             <h3 className="text-xs font-extrabold uppercase tracking-kicker text-white/40">
               {t("contact.title")}
             </h3>
@@ -105,6 +106,8 @@ export function Footer({ data, className }: FooterProps) {
                 value={`${contact.address.street}, ${contact.address.neighborhood}, ${contact.address.cep}`}
                 theme="dark"
               />
+
+              <HoursDialog inFooter />
 
               {/* Telefone */}
               <ContactInfoBlock

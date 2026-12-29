@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils"
 import { Kicker } from "@/components/atoms/kicker"
 import { Heading } from "@/components/atoms/heading"
 import { BodyText } from "@/components/atoms/body-text"
+import { OpeningHours } from "@/components/organisms/opening-hours"
 import { ServiceCard } from "@/components/molecules/service-card"
 import { useIntersection } from "@/hooks/use-intersection"
 import type { ServiceItem } from "@/types"
@@ -84,6 +85,8 @@ export function ServicosCarousel({
           </Heading>
           {description && <BodyText color="muted">{description}</BodyText>}
         </div>
+
+        <OpeningHours />
 
         {/* Carrossel */}
         <div className="relative px-10 lg:px-12">

@@ -6,7 +6,8 @@
 // acolhedora (creme + cobre), sem CTA de venda — informativo + reforço.
 // =============================================================================
 
-import { HeartHandshake } from "lucide-react"
+import { Clock, HeartHandshake } from "lucide-react"
+import { useTranslations } from "next-intl"
 import { cn } from "@/lib/utils"
 import { Kicker } from "@/components/atoms/kicker"
 import { Heading } from "@/components/atoms/heading"
@@ -18,13 +19,16 @@ import type { ServiceAcompanhanteBlockData } from "@/lib/services-content"
 interface ServiceAcompanhanteBlockProps extends BaseComponentProps {
   data: ServiceAcompanhanteBlockData
   sectionId?: string
+  changeoverHours?: string
 }
 
 export function ServiceAcompanhanteBlock({
   data,
   sectionId = "acompanhante",
+  changeoverHours,
   className,
 }: ServiceAcompanhanteBlockProps) {
+  const hours = useTranslations("hours")
   const { kicker, headline, description, amenities, note } = data
 
   return (
@@ -52,6 +56,12 @@ export function ServiceAcompanhanteBlock({
             <BodyText color="muted" size="base">
               {description}
             </BodyText>
+          )}
+          {changeoverHours && (
+            <p className="flex items-center gap-2 text-sm font-semibold text-cobre sm:text-base">
+              <Clock size={19} className="shrink-0" aria-hidden />
+              <span>{hours("changeovers")} · {changeoverHours}</span>
+            </p>
           )}
         </header>
 

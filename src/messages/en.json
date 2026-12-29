@@ -1,4 +1,20 @@
 {
+  "hours": {
+    "title": "Opening hours",
+    "link": "View hours",
+    "photoAlt": "Hospital São Rafael reception area",
+    "close": "Close opening hours",
+    "reception": "Patient services and reception",
+    "allDay": "24 hours, every day",
+    "changeovers": "Visitor and companion changeovers",
+    "until": "Until 9 pm",
+    "hyperbaric": "Hyperbaric therapy",
+    "foodCourt": "Food court",
+    "weekdays": "Monday to Friday",
+    "weekdayHours": "6:30 am to 6:30 pm",
+    "saturday": "Saturday",
+    "saturdayHours": "7:30 am to 1 pm"
+  },
   "hero": {
     "kicker": "Private multi-specialty elective surgeries",
     "headline": "High-performance healthcare with welcoming care that elevates your experience.",

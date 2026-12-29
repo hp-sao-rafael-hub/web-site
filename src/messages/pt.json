@@ -1,4 +1,20 @@
 {
+  "hours": {
+    "title": "Horários de funcionamento",
+    "link": "Ver horários",
+    "photoAlt": "Recepção do Hospital São Rafael",
+    "close": "Fechar horários",
+    "reception": "Atendimento e recepção",
+    "allDay": "24 horas, todos os dias",
+    "changeovers": "Troca de visitas e acompanhantes",
+    "until": "Até 21h",
+    "hyperbaric": "Terapia Hiperbárica",
+    "foodCourt": "Praça de Alimentação",
+    "weekdays": "Segunda a sexta",
+    "weekdayHours": "6h30 às 18h30",
+    "saturday": "Sábado",
+    "saturdayHours": "7h30 às 13h"
+  },
   "hero": {
     "kicker": "Cirurgias eletivas multiespecialidades particulares",
     "headline": "Alta performance em saúde com acolhimento que eleva a sua experiência.",

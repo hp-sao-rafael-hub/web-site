@@ -12,7 +12,7 @@ import { IMD_WHATSAPP_URL } from "@/lib/tintim"
 
 import Image from "next/image"
 import Link from "next/link"
-import { ChevronRight } from "lucide-react"
+import { ChevronRight, Clock } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { Kicker } from "@/components/atoms/kicker"
 import { Heading } from "@/components/atoms/heading"
@@ -34,12 +34,13 @@ interface ServicePageHeroProps extends BaseComponentProps {
   pills2x2?: boolean
   /** Link rastreável do CTA. Default = IMD/LP; páginas de serviço do hospital sobrescrevem. */
   whatsappHref?: string
+  openingHours?: string
 }
 
 // -----------------------------------------------------------------------------
 // COMPONENTE
 // -----------------------------------------------------------------------------
-export function ServicePageHero({ data, className, breadcrumbItems, pills2x2 = false, whatsappHref = IMD_WHATSAPP_URL }: ServicePageHeroProps) {
+export function ServicePageHero({ data, className, breadcrumbItems, pills2x2 = false, openingHours, whatsappHref = IMD_WHATSAPP_URL }: ServicePageHeroProps) {
   const { ref, hasIntersected } = useIntersection({ threshold: 0.1, once: true })
 
   const { kicker, headline, subheadline, backgroundImage, pills } = data
@@ -155,6 +156,13 @@ export function ServicePageHero({ data, className, breadcrumbItems, pills2x2 = f
               {subheadline}
             </BodyText>
           </div>
+
+          {openingHours && (
+            <p className="flex items-center gap-2 text-base font-semibold text-white">
+              <Clock size={18} aria-hidden />
+              {openingHours}
+            </p>
+          )}
 
           {/* Pills */}
           {pills.length > 0 && (

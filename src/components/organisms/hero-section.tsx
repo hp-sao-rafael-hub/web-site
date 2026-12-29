@@ -8,6 +8,7 @@
 "use client"
 
 import { useRef } from "react"
+import { HoursDialog } from "@/components/organisms/opening-hours"
 import { cn } from "@/lib/utils"
 import { Kicker } from "@/components/atoms/kicker"
 import { Heading } from "@/components/atoms/heading"
@@ -124,7 +125,7 @@ export function HeroSection({ data, onCtaClick, className }: HeroSectionProps) {
         {/* CTAs */}
         <div
           className={cn(
-            "flex flex-col sm:flex-row items-start sm:items-center gap-4 mt-2",
+            "flex flex-col sm:flex-row items-center gap-2 sm:gap-6 mt-2",
             "animate-fade-in-up [animation-delay:450ms]"
           )}
         >
@@ -138,6 +139,7 @@ export function HeroSection({ data, onCtaClick, className }: HeroSectionProps) {
           >
             {ctaPrimary.label}
           </Button>
+          <HoursDialog />
         </div>
       </div>
 
